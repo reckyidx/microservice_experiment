@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Server-Sent Events Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Hello sse</h1>
+  <div id="result"></div>
+
+  <!-- SSE Example
+  <script type="text/javascript">
+    const eventSource = new EventSource('http://localhost:3000/events-source');
+    const x = document.getElementById("result");
+    eventSource.onmessage = (e) => {
+      x.innerHTML += e.data + "<br>";
+    };
+
+    eventSource.onerror = (e) => {
+      x.innerHTML = `<h1>Event Source failed before initial</h1>`
+    }
+
+  </script> -->
+</body>
+
+</html>
